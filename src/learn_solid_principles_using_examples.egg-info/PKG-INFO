@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: learn_solid_principles_using_examples
+Version: 0.1.0
+Summary: Production-grade SOLID principles examples
+Requires-Python: >=3.9
+License-File: LICENSE
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: ruff>=0.6; extra == "dev"
+Requires-Dist: mypy>=1.8; extra == "dev"
+Requires-Dist: mkdocs>=1.6; extra == "dev"
+Requires-Dist: mkdocs-material>=9.5; extra == "dev"
+Requires-Dist: mkdocstrings[python]>=0.25; extra == "dev"
+Dynamic: license-file

@@ -1,0 +1,7 @@
+site_name: learn_solid_principles_using_examples
+theme:
+  name: material
+nav:
+  - Home: docs/index.md
+  - OCP: docs/ocp.md
+  - Style Guide: docs/style_guide.md
